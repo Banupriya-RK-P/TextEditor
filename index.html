@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Text Editor</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="images/favicon.jpg">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <div class="main_container">
+        <h3 class="title" style="text-align: center; font-weight: bold; font-family: 'Courier New', Courier, monospace;color:white;">Text Editor</h3>
+        <div class="tools_container">
+            <button class="tools_button" id="bold_icon"><i class="fa-solid fa-bold" id="bold"></i></button>
+            <button class="tools_button" id="italic_icon"><i class="fa-solid fa-italic" id="italic"></i></button>
+            <button class="tools_button" id="underline_icon"><i class="fa-solid fa-underline" id="underline"></i></button>
+            <button class="tools_button" id="text_icon"><i class="fa-solid fa-a" id="casesense"></i></button>
+            <input type="search" class="search_icon">
+            <button class="tools_button" id="find_text">Find</button>
+        </div>
+        <div class="textarea_container">
+         <div id="textarea_holder"  contenteditable="true"></div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
